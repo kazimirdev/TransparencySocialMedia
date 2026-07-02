@@ -1,0 +1,208 @@
+
+	Spearman's rank correlation rho
+
+data:  tt_legal$FreedomScore and tt_legal$TikTok_LegalPct
+S = 152715, p-value = 0.000172
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.3477528 
+
+
+	Spearman's rank correlation rho
+
+data:  tt_legal$FreedomScore and tt_legal$ln_TikTokReq
+S = 128165, p-value = 5.436e-07
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.4526033 
+
+
+	Spearman's rank correlation rho
+
+data:  tt_legal$ln_TikTokReq and tt_legal$TikTok_LegalPct
+S = 94381, p-value = 3.765e-12
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.5968952 
+
+
+	Spearman's rank correlation rho
+
+data:  tt_emerg$FreedomScore and tt_emerg$TikTok_EmergPct
+S = 185795, p-value = 0.02896
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.2064639 
+
+
+	Spearman's rank correlation rho
+
+data:  tt_emerg$FreedomScore and tt_emerg$ln_TikTokReq
+S = 128165, p-value = 5.436e-07
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.4526033 
+
+
+	Spearman's rank correlation rho
+
+data:  tt_emerg$ln_TikTokReq and tt_emerg$TikTok_EmergPct
+S = 107813, p-value = 8.35e-10
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.5395292 
+
+
+Call:
+lm(formula = TikTok_LegalPct ~ ln_TikTokReq + FreedomScore, data = tt_legal)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-25.873 -13.565  -9.735  -5.438  92.388 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)   8.90284    6.72920   1.323   0.1886  
+ln_TikTokReq  2.60047    1.39365   1.866   0.0647 .
+FreedomScore -0.07199    0.10418  -0.691   0.4910  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 27 on 109 degrees of freedom
+Multiple R-squared:  0.03116,	Adjusted R-squared:  0.01339 
+F-statistic: 1.753 on 2 and 109 DF,  p-value: 0.1781
+
+
+Call:
+lm(formula = TikTok_EmergPct ~ ln_TikTokReq + FreedomScore, data = tt_emerg)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-37.72 -16.99 -12.78  13.33  93.56 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)  12.06665    7.33014   1.646    0.103  
+ln_TikTokReq  3.75362    1.51811   2.473    0.015 *
+FreedomScore -0.09249    0.11349  -0.815    0.417  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 29.42 on 109 degrees of freedom
+Multiple R-squared:  0.05395,	Adjusted R-squared:  0.03659 
+F-statistic: 3.108 on 2 and 109 DF,  p-value: 0.04868
+
+
+Call:
+lm(formula = (TikTok_LegalPct - 5) ~ ln_TikTokReq + FreedomScore, 
+    data = tt_legal)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-25.873 -13.565  -9.735  -5.438  92.388 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)   3.90284    6.72920   0.580   0.5631  
+ln_TikTokReq  2.60047    1.39365   1.866   0.0647 .
+FreedomScore -0.07199    0.10418  -0.691   0.4910  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 27 on 109 degrees of freedom
+Multiple R-squared:  0.03116,	Adjusted R-squared:  0.01339 
+F-statistic: 1.753 on 2 and 109 DF,  p-value: 0.1781
+
+
+Call:
+lm(formula = (TikTok_LegalPct + 5) ~ ln_TikTokReq + FreedomScore, 
+    data = tt_legal)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-25.873 -13.565  -9.735  -5.438  92.388 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)  13.90284    6.72920   2.066   0.0412 *
+ln_TikTokReq  2.60047    1.39365   1.866   0.0647 .
+FreedomScore -0.07199    0.10418  -0.691   0.4910  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 27 on 109 degrees of freedom
+Multiple R-squared:  0.03116,	Adjusted R-squared:  0.01339 
+F-statistic: 1.753 on 2 and 109 DF,  p-value: 0.1781
+
+
+Call:
+lm(formula = (TikTok_EmergPct + 5) ~ ln_TikTokReq + FreedomScore, 
+    data = tt_emerg)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-37.72 -16.99 -12.78  13.33  93.56 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)  17.06665    7.33014   2.328   0.0217 *
+ln_TikTokReq  3.75362    1.51811   2.473   0.0150 *
+FreedomScore -0.09249    0.11349  -0.815   0.4169  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 29.42 on 109 degrees of freedom
+Multiple R-squared:  0.05395,	Adjusted R-squared:  0.03659 
+F-statistic: 3.108 on 2 and 109 DF,  p-value: 0.04868
+
+
+Call:
+lm(formula = (TikTok_EmergPct - 5) ~ ln_TikTokReq + FreedomScore, 
+    data = tt_emerg)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-37.72 -16.99 -12.78  13.33  93.56 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)   7.06665    7.33014   0.964    0.337  
+ln_TikTokReq  3.75362    1.51811   2.473    0.015 *
+FreedomScore -0.09249    0.11349  -0.815    0.417  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 29.42 on 109 degrees of freedom
+Multiple R-squared:  0.05395,	Adjusted R-squared:  0.03659 
+F-statistic: 3.108 on 2 and 109 DF,  p-value: 0.04868
+
+
+	Welch Two Sample t-test
+
+data:  TikTok_LegalPct by FH_group
+t = 0.57959, df = 99.184, p-value = 0.5635
+alternative hypothesis: true difference in means between group high and group low is not equal to 0
+95 percent confidence interval:
+ -7.308156 13.339498
+sample estimates:
+mean in group high  mean in group low 
+          13.91823           10.90256 
+
+
+	Welch Two Sample t-test
+
+data:  TikTok_EmergPct by FH_group
+t = 0.12298, df = 95.732, p-value = 0.9024
+alternative hypothesis: true difference in means between group high and group low is not equal to 0
+95 percent confidence interval:
+ -10.80492  12.23220
+sample estimates:
+mean in group high  mean in group low 
+          18.55109           17.83745 
+

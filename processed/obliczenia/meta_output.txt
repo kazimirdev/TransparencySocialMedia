@@ -1,0 +1,109 @@
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+   1.00   26.25   60.50   56.42   85.75  100.00      52 
+
+	Spearman's rank correlation rho
+
+data:  meta$FreedomScore and meta$Meta_CompliancePct
+S = 563661, p-value = 2.409e-15
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.5295551 
+
+
+	Spearman's rank correlation rho
+
+data:  meta$FreedomScore and meta$ln_MetaReq
+S = 689296, p-value = 7.477e-10
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.4246967 
+
+
+	Spearman's rank correlation rho
+
+data:  meta$ln_MetaReq and meta$Meta_CompliancePct
+S = 198465, p-value < 2.2e-16
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.8343564 
+
+ num [1:193] 0 0 63 40.9 43.9 74.3 70.4 0 84.4 85.4 ...
+ num [1:193] 0.693 0 4.304 3.135 4.06 ...
+
+Call:
+lm(formula = Meta_CompliancePct ~ ln_MetaReq + FreedomScore, 
+    data = meta)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-37.362 -13.680  -1.547   7.844  91.671 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -7.11521    2.85112  -2.496   0.0134 *  
+ln_MetaReq    7.74850    0.48028  16.133  < 2e-16 ***
+FreedomScore  0.23985    0.04819   4.977 1.44e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 18.92 on 190 degrees of freedom
+Multiple R-squared:  0.6972,	Adjusted R-squared:  0.6941 
+F-statistic: 218.8 on 2 and 190 DF,  p-value: < 2.2e-16
+
+
+Call:
+lm(formula = (Meta_CompliancePct + 5) ~ ln_MetaReq + FreedomScore, 
+    data = meta)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-37.362 -13.680  -1.547   7.844  91.671 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -2.11521    2.85112  -0.742    0.459    
+ln_MetaReq    7.74850    0.48028  16.133  < 2e-16 ***
+FreedomScore  0.23985    0.04819   4.977 1.44e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 18.92 on 190 degrees of freedom
+Multiple R-squared:  0.6972,	Adjusted R-squared:  0.6941 
+F-statistic: 218.8 on 2 and 190 DF,  p-value: < 2.2e-16
+
+
+Call:
+lm(formula = (Meta_CompliancePct - 5) ~ ln_MetaReq + FreedomScore, 
+    data = meta)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-37.362 -13.680  -1.547   7.844  91.671 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -12.11521    2.85112  -4.249 3.36e-05 ***
+ln_MetaReq     7.74850    0.48028  16.133  < 2e-16 ***
+FreedomScore   0.23985    0.04819   4.977 1.44e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 18.92 on 190 degrees of freedom
+Multiple R-squared:  0.6972,	Adjusted R-squared:  0.6941 
+F-statistic: 218.8 on 2 and 190 DF,  p-value: < 2.2e-16
+
+
+	Welch Two Sample t-test
+
+data:  Meta_CompliancePct by FH_group
+t = 5.9157, df = 189.3, p-value = 1.52e-08
+alternative hypothesis: true difference in means between group high and group low is not equal to 0
+95 percent confidence interval:
+ 17.84539 35.69996
+sample estimates:
+mean in group high  mean in group low 
+          45.37374           18.60106 
+

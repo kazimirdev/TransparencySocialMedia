@@ -1,0 +1,91 @@
+
+	Spearman's rank correlation rho
+
+data:  google$FreedomScore and google$Google_EstCompliancePct
+S = 83283, p-value = 4.85e-12
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.6032892 
+
+
+	Spearman's rank correlation rho
+
+data:  google$FreedomScore and google$ln_GoogleReq
+S = 96835, p-value = 1.805e-09
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.5387382 
+
+
+	Spearman's rank correlation rho
+
+data:  google$ln_GoogleReq and google$Google_EstCompliancePct
+S = 54084, p-value < 2.2e-16
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.7423761 
+
+
+Call:
+lm(formula = Google_EstCompliancePct ~ ln_GoogleReq + FreedomScore, 
+    data = google)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-46.766 -19.929   0.314  16.410  73.107 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -4.41999    5.93522  -0.745  0.45811    
+ln_GoogleReq  6.99983    0.89680   7.805 4.66e-12 ***
+FreedomScore  0.32270    0.09628   3.352  0.00112 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 23.84 on 105 degrees of freedom
+Multiple R-squared:  0.5633,	Adjusted R-squared:  0.555 
+F-statistic: 67.73 on 2 and 105 DF,  p-value: < 2.2e-16
+
+
+	Welch Two Sample t-test
+
+data:  Google_EstCompliancePct by FH_group
+t = 6.1522, df = 96.103, p-value = 1.752e-08
+alternative hypothesis: true difference in means between group high and group low is not equal to 0
+95 percent confidence interval:
+ 24.66291 48.15781
+sample estimates:
+mean in group high  mean in group low 
+          60.73039           24.32003 
+
+
+	Spearman's rank correlation rho
+
+data:  google$FreedomScore and google$Google_EstCompliancePct + 5
+S = 83283, p-value = 4.85e-12
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.6032892 
+
+
+	Spearman's rank correlation rho
+
+data:  google$FreedomScore and google$Google_EstCompliancePct - 5
+S = 83283, p-value = 4.85e-12
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.6032892 
+
+              Estimate Std. Error    t value     Pr(>|t|)
+(Intercept)  0.5800116 5.93521786 0.09772373 9.223380e-01
+ln_GoogleReq 6.9998299 0.89679984 7.80534242 4.660427e-12
+FreedomScore 0.3226968 0.09627778 3.35172661 1.117185e-03
+               Estimate Std. Error   t value     Pr(>|t|)
+(Intercept)  -9.4199884 5.93521786 -1.587134 1.154892e-01
+ln_GoogleReq  6.9998299 0.89679984  7.805342 4.660427e-12
+FreedomScore  0.3226968 0.09627778  3.351727 1.117185e-03

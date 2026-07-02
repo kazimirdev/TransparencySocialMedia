@@ -1,0 +1,65 @@
+df <- read.csv("merged.csv", stringsAsFactors = FALSE)
+
+# helpers
+spearman_row <- function(d, x, y, label){
+  d <- d[!is.na(d[[x]]) & !is.na(d[[y]]), ]
+  ct <- cor.test(d[[x]], d[[y]], method="spearman")
+  data.frame(
+    block = label,
+    n = nrow(d),
+    rho = unname(ct$estimate),
+    p = ct$p.value
+  )
+}
+
+lm_row <- function(d, y, x1, x2, label){
+  d <- d[!is.na(d[[y]]) & !is.na(d[[x1]]) & !is.na(d[[x2]]), ]
+  m <- lm(d[[y]] ~ d[[x1]] + d[[x2]])
+  s <- summary(m)
+  data.frame(
+    block = label,
+    n = nrow(d),
+    beta_lnReq = unname(coef(m)[2]),
+    p_lnReq = s$coefficients[2,4],
+    beta_freedom = unname(coef(m)[3]),
+    p_freedom = s$coefficients[3,4],
+    r2 = s$r.squared
+  )
+}
+
+# --- META
+meta <- df[!is.na(df$FreedomScore) & !is.na(df$Meta_TotalRequests) & !is.na(df$Meta_CompliancePct), ]
+meta$Meta_CompliancePct <- as.numeric(meta$Meta_CompliancePct)
+meta$ln_Req <- log(as.numeric(meta$Meta_TotalRequests) + 1)
+
+# --- GOOGLE
+google <- df[!is.na(df$FreedomScore) & !is.na(df$Google_TotalRequests) & !is.na(df$Google_EstCompliancePct), ]
+google$Google_EstCompliancePct <- as.numeric(google$Google_EstCompliancePct)
+google$ln_Req <- log(as.numeric(google$Google_TotalRequests) + 1)
+
+# --- TIKTOK
+tt <- df[!is.na(df$FreedomScore) & !is.na(df$TikTok_Total_requests), ]
+tt$ln_Req <- log(as.numeric(tt$TikTok_Total_requests) + 1)
+tt$TikTok_LegalPct <- as.numeric(tt$TikTok_Percentage_of_legal_requests_where_some_data_was_disclosed)
+tt$TikTok_EmergPct <- as.numeric(tt$TikTok_Percentage_of_emergency_requests_where_some_data_was_disclosed)
+
+tt_legal <- tt[!is.na(tt$TikTok_LegalPct), ]
+tt_emerg <- tt[!is.na(tt$TikTok_EmergPct), ]
+
+install.packages("ppcor")
+library(ppcor)
+
+# META: Freedom vs Compliance, controlling ln(Requests)
+pcor.test(meta$FreedomScore, meta$Meta_CompliancePct, meta$ln_Req, method="spearman")
+
+# GOOGLE
+pcor.test(google$FreedomScore, google$Google_EstCompliancePct, google$ln_Req, method="spearman")
+
+# TIKTOK legal
+pcor.test(tt_legal$FreedomScore, tt_legal$TikTok_LegalPct, tt_legal$ln_Req, method="spearman")
+
+# TIKTOK emerg
+pcor.test(tt_emerg$FreedomScore, tt_emerg$TikTok_EmergPct, tt_emerg$ln_Req, method="spearman")
+
+summary(lm(TikTok_LegalPct ~ ln_Req, data=tt_legal))
+summary(lm(TikTok_EmergPct ~ ln_Req, data=tt_emerg))

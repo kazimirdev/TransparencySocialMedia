@@ -1,0 +1,52 @@
+{
+  "chart": {
+    "title": "Freedom score",
+    "subtitle": "Data by [Freedom House](#dod:freedom-house). The score captures the extent of free and fair elections, political pluralism and participation, a functioning government, freedom of expression and association, the rule of law, and personal autonomy. Higher scores indicate more freedom.",
+    "citation": "Freedom House (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/freedom-score-fh?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Argentina",
+      "Australia",
+      "Botswana",
+      "China"
+    ]
+  },
+  "columns": {
+    "Total democracy score": {
+      "titleShort": "Total democracy score",
+      "titleLong": "Total democracy score",
+      "descriptionShort": "Freedom House's total democracy score is a 0-to-100 aggregate that adds up a country's points on 25 indicators of political rights (max 40) and civil liberties (max 60), creating a single snapshot of the freedoms people actually enjoy.",
+      "descriptionKey": [
+        "It distills a detailed checklist—10 political-rights and 15 civil-liberties questions—into one intuitive figure, making complex governance data easy to grasp.",
+        "The number is the gateway to Freedom House's headline categories Free, Partly Free, Not Free, so a small point swing can shift a country's global status.",
+        "Scores are re-evaluated each year: analysts adjust points only when real-world events warrant, allowing the metric to flag both rapid crackdowns and gradual reforms."
+      ],
+      "unit": "",
+      "timespan": "2002-2024",
+      "type": "Integer",
+      "owidVariableId": 1039983,
+      "shortName": "total_score",
+      "lastUpdated": "2025-06-02",
+      "nextUpdate": "2026-06-02",
+      "citationShort": "Freedom House (2025) – processed by Our World in Data",
+      "citationLong": "Freedom House (2025) – processed by Our World in Data. “Total democracy score” [dataset]. Freedom House, “Freedom in the World” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1039983.metadata.json"
+    },
+    "World region according to OWID": {
+      "titleShort": "World region according to OWID",
+      "titleLong": "World region according to OWID",
+      "descriptionShort": "Regions defined by Our World in Data, which are used in OWID charts and maps.",
+      "unit": "",
+      "timespan": "2023-2023",
+      "type": "Continent",
+      "owidVariableId": 900801,
+      "shortName": "owid_region",
+      "lastUpdated": "2023-01-01",
+      "citationShort": "Our World in Data – processed by Our World in Data",
+      "citationLong": "Our World in Data – processed by Our World in Data. “World region according to OWID” [dataset]. Our World in Data, “Regions” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/900801.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-01-23",
+  "activeFilters": {}
+}

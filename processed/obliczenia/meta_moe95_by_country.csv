@@ -1,0 +1,245 @@
+"Country","Meta_TotalRequests","Meta_RequestsSomeData","Meta_CompliancePct","MOE95_pct"
+"Aruba",0,0,0,NA
+"Afghanistan",1,0,0,0
+"Angola",0,0,0,NA
+"Anguilla",0,0,0,NA
+"Aland Islands",0,0,0,NA
+"Albania",73,46,63,11.0747155181734
+"Andorra",22,9,40.9,20.5454179770025
+"United Arab Emirates",57,25,43.9,12.8821627417552
+"Argentina",8124,6036,74.3,0.950256966059334
+"Armenia",27,19,70.4,17.2239287028653
+"American Samoa",0,0,0,NA
+"Antarctica",0,0,0,NA
+"French Southern Territories",0,0,0,NA
+"Antigua and Barbuda",0,0,0,NA
+"Australia",5115,4316,84.4,0.994951066653175
+"Austria",3190,2725,85.4,1.22455917477323
+"Azerbaijan",11,1,9.1,16.9889697720124
+"Burundi",0,0,0,NA
+"Belgium",2723,2268,83.3,1.40123776253775
+"Benin",1,0,0,0
+"Bonaire, Sint Eustatius and Saba",1,1,100,0
+"Burkina Faso",1,0,0,0
+"Bangladesh",2427,1617,66.6,1.8760695139885
+"Bulgaria",355,283,79.7,4.18285690572781
+"Bahrain",0,0,0,NA
+"Bahamas",2,0,0,0
+"Bosnia and Herzegovina",244,159,65.2,5.97832274170802
+"Saint Barthelemy",0,0,0,NA
+"Belarus",24,0,0,0
+"Belize",12,6,50,28.2901631902917
+"Bermuda",0,0,0,NA
+"Bolivia",33,7,21.2,13.9482863798697
+"Brazil",54126,43118,79.7,0.339102261465291
+"Barbados",0,0,0,NA
+"Bhutan",13,2,15.4,19.6133773192687
+"Bouvet Island",0,0,0,NA
+"Botswana",3,0,0,0
+"Central African Republic",0,0,0,NA
+"Canada",5975,4898,82,0.97468986220209
+"Cocos (Keeling) Islands",0,0,0,NA
+"Switzerland",1241,804,64.8,2.65746248254862
+"Chile",987,522,52.9,3.11416823342268
+"China",2,0,0,0
+"Cote d'Ivoire",2,2,100,0
+"Cameroon",3,0,0,0
+"Democratic Republic of Congo",0,0,0,NA
+"Congo",0,0,0,NA
+"Cook Islands",0,0,0,NA
+"Colombia",7558,5811,76.9,0.950424515736595
+"Comoros",1,1,100,0
+"Costa Rica",76,32,42.1,11.1003586339367
+"Cuba",0,0,0,NA
+"Curacao",0,0,0,NA
+"Christmas Island",0,0,0,NA
+"Cayman Islands",0,0,0,NA
+"Cyprus",17,12,70.6,21.6599931269452
+"Czechia",1472,1250,84.9,1.8282090315936
+"Germany",41967,32198,76.7,0.404327878285736
+"Djibouti",3,0,0,0
+"Dominica",0,0,0,NA
+"Denmark",316,264,83.5,4.08817127775795
+"Dominican Republic",513,215,41.9,4.26979855277207
+"Algeria",76,35,46.1,11.2062842298407
+"Ecuador",3563,2504,70.3,1.50071243156914
+"Egypt",11,2,18.2,22.7930947667453
+"Eritrea",0,0,0,NA
+"Western Sahara",0,0,0,NA
+"Spain",6237,4275,68.5,1.15241795563955
+"Estonia",87,55,63.2,10.1328946254397
+"Ethiopia",0,0,0,NA
+"Finland",589,502,85.2,2.86546173986055
+"Fiji",3,0,0,0
+"France",32246,26925,83.5,0.4051508760693
+"Faroe Islands",0,0,0,NA
+"Micronesia (country)",0,0,0,NA
+"Gabon",0,0,0,NA
+"United Kingdom",21684,18706,86.3,0.458141660073805
+"Georgia",65,55,84.6,8.77136899084746
+"Guernsey",0,0,0,NA
+"Ghana",38,13,34.2,15.0842026007445
+"Gibraltar",0,0,0,NA
+"Guinea",0,0,0,NA
+"Guadeloupe",0,0,0,NA
+"Gambia",1,0,0,0
+"Guinea-Bissau",0,0,0,NA
+"Equatorial Guinea",1,0,0,0
+"Greece",2000,1299,65,2.0910993276265
+"Grenada",2,0,0,0
+"Greenland",0,0,0,NA
+"Guatemala",1472,843,57.3,2.52716423315212
+"French Guiana",0,0,0,NA
+"Guam",0,0,0,NA
+"Guyana",8,2,25,30.0062493490939
+"Hong Kong",42,2,4.8,6.44061188719531
+"Heard Island and McDonald Islands",0,0,0,NA
+"Honduras",10,0,0,0
+"Croatia",275,204,74.2,5.17250940121281
+"Haiti",0,0,0,NA
+"Hungary",2007,1345,67,2.05695669927213
+"Indonesia",478,383,80.1,3.57746518549725
+"Isle Of Man",0,0,0,NA
+"India",201799,143401,71.1,0.197857552927152
+"British Indian Ocean Territory",0,0,0,NA
+"Ireland",1110,827,74.5,2.56399737201926
+"Iran",0,0,0,NA
+"Iraq",13,0,0,0
+"Iceland",4,4,100,0
+"Israel",1679,1362,81.1,1.87196710148435
+"Italy",4036,2479,61.4,1.50179932459746
+"Jamaica",24,14,58.3,19.7243739045356
+"Jersey",0,0,0,NA
+"Jordan",1873,461,24.6,1.9508200762456
+"Japan",1106,797,72.1,2.64442820921815
+"Kazakhstan",17,0,0,0
+"Kenya",35,14,40,16.2303419557322
+"Kyrgyzstan",13,0,0,0
+"Cambodia",3,0,0,0
+"Kiribati",0,0,0,NA
+"Saint Kitts and Nevis",0,0,0,NA
+"South Korea",3179,2596,81.7,1.34526208115818
+"Kuwait",3,1,33.3,53.3444432872781
+"Laos",0,0,0,NA
+"Lebanon",3,0,0,0
+"Liberia",3,0,0,0
+"Libya",68,29,42.6,11.7550371168518
+"Saint Lucia",0,0,0,NA
+"Liechtenstein",8,6,75,30.0062493490939
+"Sri Lanka",229,108,47.2,6.46557882466169
+"Lesotho",1,0,0,0
+"Lithuania",641,555,86.6,2.63854645116418
+"Luxembourg",53,31,58.5,13.2658308160756
+"Latvia",54,40,74.1,11.6885178693544
+"Saint Martin",1,1,100,0
+"Morocco",1188,388,32.7,2.66681117719683
+"Monaco",1,0,0,0
+"Moldova",25,11,44,19.4583682769137
+"Madagascar",2,0,0,0
+"Maldives",76,34,44.7,11.1789184155376
+"Mexico",10072,5490,54.5,0.972514780062562
+"Marshall Islands",0,0,0,NA
+"North Macedonia",204,100,49,6.8600532975442
+"Mali",0,0,0,NA
+"Malta",677,529,78.1,3.11337735337795
+"Myanmar",0,0,0,NA
+"Montenegro",100,58,58,9.6737467405344
+"Mongolia",98,56,57.1,9.79795897113271
+"Northern Mariana Islands",0,0,0,NA
+"Mozambique",3,0,0,0
+"Mauritania",0,0,0,NA
+"Montserrat",0,0,0,NA
+"Martinique",0,0,0,NA
+"Mauritius",8,0,0,0
+"Malawi",3,1,33.3,53.3444432872781
+"Malaysia",163,133,81.6,5.94923483996187
+"Mayotte",0,0,0,NA
+"Namibia",0,0,0,NA
+"New Caledonia",0,0,0,NA
+"Niger",1,0,0,0
+"Norfolk Island",0,0,0,NA
+"Nigeria",29,14,48.3,18.1873205753381
+"Nicaragua",0,0,0,NA
+"Niue",0,0,0,NA
+"Netherlands",1112,937,84.3,2.14036435758688
+"Norway",95,55,57.9,9.92846259204362
+"Nepal",2021,1253,62,2.11622941466287
+"Nauru",1,0,0,0
+"New Zealand",339,267,78.8,4.35389952849749
+"Oman",7,0,0,0
+"Pakistan",3764,3095,82.2,1.22130753007192
+"Panama",153,104,68,7.393220086919
+"Pitcairn",0,0,0,NA
+"Peru",896,435,48.5,3.27257153111579
+"Philippines",158,90,57,7.7205128829348
+"Palau",0,0,0,NA
+"Papua New Guinea",2,0,0,0
+"Poland",18853,13256,70.3,0.652182695241605
+"Puerto Rico",0,0,0,NA
+"North Korea",0,0,0,NA
+"Portugal",2121,1008,47.5,2.12531308860347
+"Paraguay",89,34,38.2,10.0946639207529
+"French Polynesia",0,0,0,NA
+"Qatar",2,0,0,0
+"Reunion",0,0,0,NA
+"Romania",759,486,64,3.41423072013773
+"Russia",8,0,0,0
+"Rwanda",0,0,0,NA
+"Saudi Arabia",2,0,0,0
+"Sudan",0,0,0,NA
+"Senegal",8,0,0,0
+"Singapore",1207,999,82.8,2.13063755548866
+"South Georgia and the South Sandwich Islands",0,0,0,NA
+"Saint Helena",0,0,0,NA
+"Svalbard and Jan Mayen",0,0,0,NA
+"Solomon Islands",0,0,0,NA
+"Sierra Leone",0,0,0,NA
+"El Salvador",40,10,25,13.4192026588766
+"San Marino",7,5,71.4,33.466401061363
+"Somalia",0,0,0,NA
+"Saint Pierre and Miquelon",0,0,0,NA
+"Serbia",710,499,70.3,3.36170847279213
+"South Sudan",1,0,0,0
+"Sao Tome and Principe",0,0,0,NA
+"Suriname",1,0,0,0
+"Slovakia",14,7,50,26.1916017074176
+"Slovenia",50,26,52,13.8482010384021
+"Sweden",1563,1332,85.2,1.75944504574345
+"Eswatini",2,0,0,0
+"Sint Maarten",0,0,0,NA
+"Seychelles",6,2,33.3,37.7202175870556
+"Syria",2,0,0,0
+"Turks and Caicos Islands",0,0,0,NA
+"Chad",3,1,33.3,53.3444432872781
+"Togo",0,0,0,NA
+"Thailand",1469,1010,68.8,2.3702295450718
+"Tajikistan",0,0,0,NA
+"Tokelau",0,0,0,NA
+"Turkmenistan",0,0,0,NA
+"East Timor",0,0,0,NA
+"Tonga",0,0,0,NA
+"Trinidad and Tobago",2,1,50,69.2964645562817
+"Tunisia",121,4,3.3,3.18567114947081
+"Tuvalu",1,0,0,0
+"Taiwan",9473,8261,87.2,0.672655018030554
+"Tanzania",1,0,0,0
+"Uganda",2,0,0,0
+"Ukraine",51,27,52.9,13.6989824769479
+"United States Minor Outlying Islands",0,0,0,NA
+"Uruguay",126,68,54,8.70299445494786
+"United States",156556,137586,87.9,0.161648725300237
+"Uzbekistan",4,0,0,0
+"Vatican City",0,0,0,NA
+"Saint Vincent and the Grenadines",0,0,0,NA
+"Venezuela",32,0,0,0
+"British Virgin Islands",0,0,0,NA
+"US Virgin Islands",0,0,0,NA
+"Vietnam",21,6,28.6,19.3218356615859
+"Vanuatu",0,0,0,NA
+"Wallis and Futuna",0,0,0,NA
+"Samoa",2,0,0,0
+"Kosovo",96,54,56.2,9.92363419443704
+"Yemen",2,0,0,0
+"South Africa",36,20,55.6,16.2321971699985
+"Zambia",22,1,4.5,8.70425684090933
+"Zimbabwe",2,0,0,0
